@@ -70,3 +70,27 @@
     }
 }
 ```
+
+## yande.re
+
+```json
+{
+    "name": "Yandere",
+    "dynamic": {
+        "url": "https://yande.re/tag?order=count",
+        "type": "container",
+        "itemSelector": ".highlightable tr",
+        "nameSelector": "a+a",
+        "linkSelector": "a+a",
+        "nextPageSelector": ".pagination .current + a",
+        "handler": {
+            "type": "manga",
+            "itemSelector": "a.thumb",
+            "nextPageSelector": ".pagination .current + a",
+            "handler": {
+                "itemSelector": "#image"
+            }
+        }
+    }
+}
+```
