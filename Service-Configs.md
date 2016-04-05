@@ -63,6 +63,7 @@
             "type": "manga",
             "itemSelector": ".thumb a",
             "nextPageSelector": ".pagination b + a",
+            "fetchSize": 2,
             "handler": {
                 "itemSelector": "#image"
             }
@@ -87,6 +88,7 @@
             "type": "manga",
             "itemSelector": "a.thumb",
             "nextPageSelector": ".pagination .current + a",
+            "fetchSize": 1,
             "handler": {
                 "itemSelector": "#image"
             }
